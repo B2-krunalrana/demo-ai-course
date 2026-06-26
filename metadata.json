@@ -1,0 +1,6 @@
+{
+  "name": "AI Fundamentals Presentation",
+  "description": "An interactive slide-deck presentation player on AI Fundamentals, Large Language Models, and Prompt Engineering designed by Krunal Rana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
